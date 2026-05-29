@@ -30,4 +30,4 @@ This project is a comprehensive Power BI dashboard designed to analyze and visua
 - 
 ## 🔗 Connect with Me
 - [LinkedIn Profile](https://www.linkedin.com/in/arta-mohammadbeigi/)
-- Check out my [LinkedIn Post]([https://www.linkedin.com/in/arta-mohammadbeigi/](https://www.linkedin.com/posts/arta-mohammadbeigi_powerbi-datavisualization-sql-activity-7299903422885957633-3gdf?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAEmWXa4BEtcmqawEUzszjRNPxh2T4e1m2Uw)) about this project.
+- Check out my [LinkedIn Post](https://www.linkedin.com/in/arta-mohammadbeigi/) about this project.
